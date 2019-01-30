@@ -23,9 +23,10 @@ This is the end of the Adafruit setup. If you want to learn more about adafruit 
 
 1. We start by creating an account. Go to https://zapier.com/ and click on the "Sign up" button in the top right.
 2. Start by making a zap. Click on the "Make a Zap!" Button to create a zap. *Make sure that you are logged in!*
-
 3. It's time to make new triggers. Typ "Toggle" in the search bar and look for the power button icon in the list.
-4. When you click on Toggle there will appear a screen with 
+4. When you click on Toggle there will appear a screen with 3 options: New project, New Time Entry, New Time Entry Started. We will use "New Time Entry Started". We use this one so every time you log in on your Toggl account this trigger get started again.
+5. To link Zapier and Toggl we have to connect the acounts. Click "Connect an Account"
+6. 
 
 
 
