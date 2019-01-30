@@ -13,7 +13,8 @@ You have to make an account if you want to make use of Adafruit IO. So the first
 2. Go to the left sidebar and click "Dashboards", create a new dashboard and give your dashboard a name. *If you don't see "Dashboard" in the left sidebar, make sure that you used the previous links. Make sure that you are not on https://www.adafruit.com/ .*
 3. It's time to create a Adafruit IO Key. Look for the "Adafruit IO Keybutton" (AIO Key). Receive your key by clicking on the key button. *If you can't find the key button then it's also possible to go to "settings" in the menu on the left and find the AIO key there.*
 4. Your AdafruitIO Key should appear on your screen. Make sure you don't forget the AIO key because we need it later.
-5. Its time to make a feed. You can find "feeds" in the menu on the left. Make a new feed and call it "toggl". *You can give your feed a different name but it's easier for now to call it "toggle".*
+5. Its time to make a feed. You can find "feeds" in the menu on the left. Click on the "Actions" box and a drop down will appear. Click "create a new feed"
+6. Make a new feed and call it "toggl". *You can give your feed a different name but it's easier for now to call it "toggle".*
 
 At this point you have a decent Adafruit setup. We will come back later to receive values from the feed.
 This is the end of the Adafruit setup. If you want to learn more about adafruit and learn more than the basics you can find info at https://learn.adafruit.com/series/adafruit-io-basics.
@@ -37,7 +38,9 @@ This is the end of the Adafruit setup. If you want to learn more about adafruit 
 14. At this point you have to use the AIO key from Adafruit IO that found earlier in the manual (Adafruit Setup, Step 4)
 15. Now you see Adafruit IO in the list. Click on test or continue right away.
 16. It's time to add some values. Those values will be send to our Adafruit IO feed at the moment that a trigger gets triggerd. For value we fill in "100" and for the feed we will fill in "toggle". *If you named your feed differently you have to fill your own chosen name in.*
-17.  
+17.  Now it's time to test our Zap. Click on "Send Test To Adafruit IO". Open your feed in https://io.adafruit.com .
+18. At this point you will see the given value, in our case is that 100. *if you don't see a value you have to check if the feed matches with the feed you named in zap. If those are the same you have to check all the steps we went through.*
+19. 
 
 
 
