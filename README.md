@@ -40,7 +40,17 @@ This is the end of the Adafruit setup. If you want to learn more about adafruit 
 16. It's time to add some values. Those values will be send to our Adafruit IO feed at the moment that a trigger gets triggerd. For value we fill in "100" and for the feed we will fill in "toggle". *If you named your feed differently you have to fill your own chosen name in.*
 17.  Now it's time to test our Zap. Click on "Send Test To Adafruit IO". Open your feed in https://io.adafruit.com .
 18. At this point you will see the given value, in our case is that 100. *if you don't see a value you have to check if the feed matches with the feed you named in zap. If those are the same you have to check all the steps we went through.*
-19. 
+19. At last you click Finish and name your Zap. Give your zap a useful name so you know what the zap.
+
+This was the hardest part in this Manual. We made sure that Adafruit, Zapier and Toggl are connected so we are almost finnished.
+It's possible to give another value to our feed without removing the 100 value.If you want to learn about that keep following this manual.
+
+# Make a new zap
+1. Follow all the Zapier steps till step 4. We now choose "New Trigger Entry" and will add 0 to our value. The feed is still called Toggl.
+2. When someone stops using Toggle a trigger will be send to Adafruit and the value in the feed will be 0.
+
+Congrats! You made a system that will show if someone is using Zappier or not. This could be useful to see if you want to make a system to see if someone is home or not. These to values (100 & 0) can be used in a code. 100 could be the value of someone being home and 0 is the value for an empty house.
+
 
 
 
