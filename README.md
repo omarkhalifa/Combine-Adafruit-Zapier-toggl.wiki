@@ -42,8 +42,8 @@ This is the end of the Adafruit setup. If you want to learn more about adafruit 
 18. At this point you will see the given value, in our case is that 100. *if you don't see a value you have to check if the feed matches with the feed you named in zap. If those are the same you have to check all the steps we went through.*
 19. At last you click Finish and name your Zap. Give your zap a useful name so you know what the zap.
 
-This was the hardest part in this Manual. We made sure that Adafruit, Zapier and Toggl are connected so we are almost finnished.
-It's possible to give another value to our feed without removing the 100 value.If you want to learn about that keep following this manual.
+_This was the hardest part in this Manual. We made sure that Adafruit, Zapier and Toggl are connected so we are almost finished._
+_It's possible to give another value to our feed without removing the 100 value.If you want to learn about that keep following this manual._
 
 # Make a new zap
 1. Follow all the Zapier steps till step 4. We now choose "New Trigger Entry" and will add 0 to our value. The feed is still called Toggl.
