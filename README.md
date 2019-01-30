@@ -46,8 +46,9 @@ _This was the hardest part in this Manual. We made sure that Adafruit, Zapier an
 _It's possible to give another value to our feed without removing the 100 value.If you want to learn about that keep following this manual._
 
 # Make a new zap
-1. Follow all the Zapier steps till step 4. We now choose "New Trigger Entry" and will add 0 to our value. The feed is still called Toggl.
-2. When someone stops using Toggle a trigger will be send to Adafruit and the value in the feed will be 0.
+1. Follow all the Zapier steps till step 4. We now choose "New Trigger Entry". Don't fill in the optional text fields and continue.
+2. Continue all the Zapier steps until step 16. now you will add 0 to our value. The feed is still called Toggl. Continue till you finished the proces.
+3. When someone stops using Toggl a trigger will be send to Adafruit and the value in the feed will be 0.
 
 Congrats! You made a system that will show if someone is using Zappier or not. This could be useful to see if you want to make a system to see if someone is home or not. These to values (100 & 0) can be used in a code. 100 could be the value of someone being home and 0 is the value for an empty house.
 
